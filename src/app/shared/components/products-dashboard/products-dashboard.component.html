@@ -1,0 +1,17 @@
+
+<div class="grid">
+  <div class="card" *ngFor="let p of productsArr">
+    <img [src]="p.image_url" alt="{{ p.title }}" />
+
+    <h4>{{ p.title }}</h4>
+
+    <div class="rating">
+      ⭐ {{ p.rating }}
+      <span>({{ p.reviews_count }})</span>
+    </div>
+
+    <div class="price">₹ {{ p.final_price }}</div>
+
+    <div class="status">{{ p.availability }}</div>
+  </div>
+</div>
